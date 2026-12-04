@@ -1,3 +1,5 @@
+> Maintained in [chirag127/yt-playlist-filter-userscript](https://github.com/chirag127/yt-playlist-filter-userscript). [Install](https://raw.githubusercontent.com/chirag127/yt-playlist-filter-userscript/main/yt-playlist-filter.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # YT Playlist Filter
 
 A live filter for a playlist: type, and every row whose title or channel does not match is
