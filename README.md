@@ -48,3 +48,24 @@ on its own.
 ## Docs
 
 Collection documentation is single-sourced in the workspace bundle: `c:\ws\docs\okf\`.
+
+## Run and test
+
+There is no build and no package manifest. The script runs in a userscript manager.
+
+```bash
+node --check yt-playlist-filter.user.js              # syntax only, prints nothing on success
+grep -c "GM_registerMenuCommand(" yt-playlist-filter.user.js   # must print 1
+grep -c "innerHTML" yt-playlist-filter.user.js                 # must print 0
+```
+
+Live behavior needs a manual test on `/playlist` and on a watch page with a playlist panel.
+
+## Project layout
+
+| Path | Purpose |
+|---|---|
+| `yt-playlist-filter.user.js` | The whole userscript (metadata block and code) |
+| `AGENTS.md` | Rules for agents editing this repo |
+| `okf/` | Local knowledge bundle (architecture, commands, decisions) |
+| `LICENSE` | MIT |
