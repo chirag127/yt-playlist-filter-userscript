@@ -47,7 +47,8 @@ on its own.
 
 ## Docs
 
-Collection documentation is single-sourced in the workspace bundle: `c:\ws\docs\okf\`.
+Repo knowledge lives in [`okf/index.md`](okf/index.md). Collection documentation is in the
+[userscripts catalog](https://github.com/chirag127/userscripts).
 
 ## Run and test
 
