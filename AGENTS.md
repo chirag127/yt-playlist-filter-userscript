@@ -1,7 +1,6 @@
-# AGENTS.md — YT Playlist Filter
+# yt-playlist-filter
 
-Read the collection rules first: [`../AGENTS.md`](../AGENTS.md). Documentation lives once in
-`c:\ws\docs\okf\` — do not create an `okf/` copy here.
+Read the collection [AGENTS.md](../../AGENTS.md) first.
 
 ## What this repo is
 
@@ -18,7 +17,7 @@ and in the watch-page playlist panel.
 4. **Hiding only.** `data-ytpf-hidden="1"` plus one rule
    (`[data-ytpf-hidden="1"]{display:none!important}`). Never touch YouTube state, never
    remove rows from the DOM.
-5. **Core is required, pinned:** `@require …/yt-core-lib-1.3.0.js`. 1.3.0 reuses the
+5. **Core is required, pinned:** `@require …/yt-core-lib-1.4.0.js`. 1.3.0 reuses the
    `.ytk2-bar` already in the DOM; 1.2.0 drew one bar per script sandbox.
 
 ## Why the code looks the way it does
@@ -55,3 +54,11 @@ grep -c "innerHTML" yt-playlist-filter.user.js                 # must be 0
 
 Then test live on `/playlist` and on a watch page with a playlist sidebar: type, scroll to
 force re-render, press Escape. Say whether you ran that or only the static checks.
+
+## Why this file remains
+
+These rules preserve this script's platform-specific behavior and compatibility boundaries; the collection guide does not define them.
+
+## Local syntax check
+
+Run `node --check yt-playlist-filter.user.js` from this repository. This checks syntax, not installed or live-site behavior.
